@@ -2,6 +2,9 @@
   "name": "himer-system",
   "version": "1.0.0",
   "main": "himer-server.js",
+  "scripts": {
+    "start": "node himer-server.js"
+  },
   "dependencies": {
     "@supabase/supabase-js": "^2.106.1",
     "blessed": "^0.1.81",
