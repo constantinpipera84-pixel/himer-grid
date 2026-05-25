@@ -6,11 +6,7 @@
     "start": "node himer-server.js"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.106.1",
-    "blessed": "^0.1.81",
-    "blessed-contrib": "^4.11.0",
-    "pidusage": "^4.0.1",
-    "sqlite3": "^6.0.1",
-    "ws": "^8.21.0"
+    "@supabase/supabase-js": "^2.39.0",
+    "ws": "^8.16.0"
   }
 }
